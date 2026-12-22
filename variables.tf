@@ -1,6 +1,7 @@
 variable "subscription_id" {
-  description = "Azure subscription ID"
+  description = "Azure subscription ID (defaults to the active subscription)"
   type        = string
+  default     = null
 }
 
 variable "resource_group_name" {

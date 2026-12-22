@@ -1,3 +1,6 @@
+# Get the active subscription details from the authenticated context
+data "azurerm_client_config" "current" {}
+
 # Get the location of the existing resource group
 data "azurerm_resource_group" "existing" {
   name = var.resource_group_name
@@ -14,7 +17,7 @@ resource "azurerm_resource_group" "main" {
 # Import the existing resource group into Terraform state
 import {
   to = azurerm_resource_group.main
-  id = "/subscriptions/${var.subscription_id}/resourceGroups/${var.resource_group_name}"
+  id = "/subscriptions/${coalesce(var.subscription_id, data.azurerm_client_config.current.subscription_id)}/resourceGroups/${var.resource_group_name}"
 }
 
 # Storage Account
