@@ -26,6 +26,7 @@ variable "address_space" {
 variable "subnets" {
   description = "Virtual network subnet configuration"
   type = map(object({
+    name             = string
     address_prefixes = list(string)
   }))
 }
