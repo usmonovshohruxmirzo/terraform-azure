@@ -1,4 +1,4 @@
-resource_group_name = "rg_5y7ph9kx_114522e6-b7f9-4b24-98e2-c6f65c35548e"
+resource_group_name = "rg_5y7ph9kx_252bcad2-0cb1-43e0-8cf4-ea3262fb129f"
 
 tags = {
   Creator = "shokhrukhmirzo_usmonov@student.itpu.uz"
